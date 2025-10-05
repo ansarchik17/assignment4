@@ -1,0 +1,57 @@
+/* Барлық бетті толық биіктікке созу */
+html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+  /* Flexbox арқылы footer-ді төмен түсіру */
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+  }
+  
+  /* Контент негізгі бөлікті алады */
+  main {
+    flex: 1;
+  }
+  
+  /* Мәтін стилі */
+  h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  
+  p {
+    text-align: justify;
+    font-size: 16px;
+  }
+  
+  /* Footer әрқашан төменде болады */
+  footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+  }
+  
+  /* Media queries for typography */
+  @media (max-width: 600px) {
+    h1 { font-size: 22px; }
+    p { font-size: 14px; }
+  }
+  
+  @media (min-width: 601px) and (max-width: 992px) {
+    h1 { font-size: 26px; }
+    p { font-size: 16px; }
+  }
+  
+  @media (min-width: 993px) {
+    h1 { font-size: 32px; }
+    p { font-size: 18px; }
+  }

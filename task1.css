@@ -1,0 +1,67 @@
+/* Footer экранның астында тұруы үшін */
+html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background-color: #fafafa;
+  }
+  
+  /* Негізгі контент бөлімі */
+  main {
+    flex: 1;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .boxes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .box {
+    background: linear-gradient(45deg, #007bff, #00c3ff);
+    color: white;
+    flex: 1;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: transform 0.3s;
+  }
+  
+  .box:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Footer әрқашан төменде */
+  footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+  }
+  
+  /* Responsive layout */
+  @media (max-width: 600px) {
+    .boxes { flex-direction: column; }
+  }
+  
+  @media (min-width: 601px) and (max-width: 992px) {
+    .boxes { flex-wrap: wrap; }
+    .box { flex: 1 1 calc(50% - 10px); }
+  }
+  
+  @media (min-width: 993px) {
+    .boxes { flex-wrap: nowrap; }
+  }
