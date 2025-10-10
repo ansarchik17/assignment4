@@ -1,9 +1,7 @@
-/* Footer экранның астында тұруы үшін */
 html, body {
     height: 100%;
     margin: 0;
   }
-  
   body {
     display: flex;
     flex-direction: column;
@@ -12,7 +10,6 @@ html, body {
     background-color: #fafafa;
   }
   
-  /* Негізгі контент бөлімі */
   main {
     flex: 1;
   }
@@ -43,7 +40,6 @@ html, body {
     transform: scale(1.05);
   }
   
-  /* Footer әрқашан төменде */
   footer {
     background-color: #212529;
     color: white;
@@ -52,7 +48,6 @@ html, body {
     margin-top: auto;
   }
   
-  /* Responsive layout */
   @media (max-width: 600px) {
     .boxes { flex-direction: column; }
   }

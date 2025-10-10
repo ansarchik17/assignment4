@@ -6,14 +6,13 @@ html, body {
   body {
     display: flex;
     flex-direction: column;
-    min-height: 100vh; /* экран биіктігіне тең */
+    min-height: 100vh; 
     font-family: "Poppins", sans-serif;
     background-color: #f8f9fa;
   }
   
-  /* Негізгі контент бөлімі */
   main {
-    flex: 1; /* бос орынды алады, footer төмен түседі */
+    flex: 1; 
   }
   
   h2 {
@@ -27,7 +26,6 @@ html, body {
     object-fit: cover;
   }
   
-  /* Footer төменде тұрады */
   footer {
     background-color: #212529;
     color: white;
